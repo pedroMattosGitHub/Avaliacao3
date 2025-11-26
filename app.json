@@ -1,4 +1,7 @@
 {
   "name": "avaliacao3",
-  "slug": "avaliacao3"
+  "slug": "avaliacao3",
+  "plugins": [
+    "expo-router"
+  ]
 }
